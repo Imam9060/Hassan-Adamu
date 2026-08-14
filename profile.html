@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Profile</title>
+        <style>
+        body {
+            
+            animation: body 2.1s infinite;
+        }
+        @keyframes body {
+            
+            0% {
+                background: radial-gradient(cyan,blue);
+            
+            }
+            
+            33.3% {
+                background: radial-gradient(cyan,blue);
+            }
+            66.6% {
+                background: radial-gradient(cyan,pink);
+            }
+            100% {
+                background: linear-gradient(cyan,blue);
+            }
+        }
+        
+            .img {
+                box-shadow: 0 0 10px #00ACFF;
+                border: 1px solid white;
+                border-radius: 20px;
+                background-image: url(fateema.png);
+                height: 200px;
+                width: 335px;
+                padding: 5px;
+                margin: none;
+                display: inline-block;
+                padding: 5px 8px auto;
+                animation: img 3s infinite;
+            }
+            
+            
+            @keyframes img {
+                25%{
+                    box-shadow: 0 0 10px #00FFFF;
+                }
+                
+                50% {
+                     box-shadow: 0 0 10px #F600FF;
+                }
+                
+                75% {
+                    box-shadow: 0 0 10px #1FFF00;
+                }
+                
+                 100% {
+                    box-shadow: 0 0 10px #FFE200;
+                }
+            }
+            
+            
+            .container2 {
+                box-shadow: 0 0 10px #00FFFF;
+                border: 1px solid #FF00F7;
+                border-radius: 50%;
+                height: 100px;
+                display: inline-block;
+                width: 100px;
+                top: 15px;
+                
+            }
+            
+            
+             {
+                width: 345px;
+                height: 205px;
+                border-radius: 20px;
+                
+                
+            }
+            
+            
+            h3 {
+                padding: 6px;
+                box-shadow: 0 0 10px #00FFF5;
+                border-radius: 20px;
+                border: 1px dashed white;
+                text-align: center;
+                width: 160px;
+                background: #2BB18E;
+                color: white;
+                display: inline-block;
+                margin: 10px;
+                
+                
+                
+                
+            }
+            
+            
+            h5 {
+                display: inline-block;
+                text-shadow: 0 0 2px gray;
+                
+            }
+            .hr {
+                
+                border: 1.5px solid #00BCFF;
+                color: black;
+                border-radius: 20px;
+                text-align: center;
+                background: radial-gradient(cyan,blue);
+                color: white;
+                font-size: 21px;
+                
+                
+                
+            }
+            
+            
+            
+            
+            .bn {
+                border: 1px dotted white;
+                padding: 10px;
+                border-radius: 20px;
+                box-shadow: 0 0 10px #00D5FF;
+                display: inline-block;
+                margin: 8px;
+                height: 35px;
+                width: 100px;
+                font-size: 15px;
+                text-align: center;
+                background: #00BD92;
+                color: white;
+                
+                
+                
+                
+            }
+            
+            .bn:hover {
+                background: green;
+                
+                transform: rotate(10deg);
+                
+            }
+            
+            
+            
+            .mn {
+                background: radial-gradient(cyan,pink);
+                border-radius: 20px;
+                border: 1px white;
+                box-shadow: 0 0 10px #C300D7;
+                text-align: center;
+                position: fixed;
+                width: 347px;
+                height: 300px;
+                
+                
+            }
+            
+            .br {
+                height: 5px;
+            }
+            
+            .on {
+                width: 348px;
+                height: 400px;
+                position: fixed;
+                text-align: center;
+                border-radius: 10px;
+                border: 0.5px solid white
+                
+                
+                
+            }
+            
+            
+            
+            .cv {
+                background: linear-gradient(cyan,blue);
+                width: 160px;
+                height: 160px;
+                border-radius: 50%;
+                border: 1px solid black;
+                text-align: center;
+                margin: none;
+                box-shadow: 0 0 10px purple;
+                
+                
+            }
+            
+            
+            
+            .c {
+                width: 159px;
+                height: 159px;
+                border: 0.8px solid white;
+                border-radius: 50%;
+                text-align: center;
+                margin: none;
+                
+                box-shadow: 0 0 10px blue;
+                
+                
+            }
+            
+            
+            h2 {
+                text-shadow: 0 0 4px gray;
+                color: white;
+                border: 0.001px solid silver;
+                border-radius: 20px;
+                text-align: center;
+                box-shadow: 0 0 10px white;
+                height: 30px;
+                width: 300px;
+                align-items: center;
+                
+            }
+            
+            .ring {
+                background: conic-gradient(cyan,blue);
+                border: 1px dotted #FF00DE;
+                border-radius: 50%;
+                height: 10px;
+                width: 10px;
+                padding: 5px;
+                margin: none;
+                display: inline-block;
+                animation: ring 3s infinite;
+                
+                
+            }
+            @keyframes ring {
+                
+                0% {
+                    transform: rotate(0deg);
+                }
+                100% {
+                    transform: rotate(360deg);
+                }
+                
+            }
+            .ring:hover {
+                background: radial-gradient(cyan,pink);
+                transform: translatex(30px);
+            }
+            
+            .go {
+                background: conic-gradient(cyan,pink);
+                width: 10px;
+                height: 10px;
+                border-bottom-left-radius:  50%;
+                border-bottom-right-radius: 50%;
+                border-top-right-radius: 50%;
+                
+                display: inline-block;
+                padding: 5px;
+                animation: go 3s infinite;
+            }
+            
+           @keyframes go {
+               
+               0% {
+                   transform: rotate(0deg);
+               }
+               100% {
+                   transform: rotate(360deg);
+               }
+           } 
+    
+            .hi {
+                display: flex;
+                flex-direction: colum;
+                background: conic-gradient(cyan,purple);
+                border: 1px dotted black;
+                border-bottom-left-radius: 50%;
+                border-top-right-radius: 50%;
+                box-shadow: 0 0 5px white;
+                
+                
+                height: 10px;
+                width: 10px;
+                display: inline-block;
+                margin: 1px;
+                bottom: 10px;
+                animation: hi 5s infinite;
+            }
+            @keyframes hi {
+                0% {
+                    transform: translatex(-300px);
+                    
+                }
+                100% {
+                    transform: translatex(350px);
+                }
+            }
+            .po {
+                position: fixed;
+                bottom: 5px;
+                
+                
+                
+            }
+            
+            .bi {
+                gap: 10px;
+                margin: 4px;
+                padding: 3px;
+                background: linear-gradient(white,blue);
+                border: 2px dotted skyblue;
+                border-top-left-radius: 20px;
+                border-bottom-right-radius: 25px;
+                border-bottom-left-radius: 20px;
+                border-bottom-color: #00F8FF;
+                border-top-color: #00FF6D;
+                width: 250px;
+                font-size: 20px;
+                
+                
+                
+                
+            }
+            
+            h6:hover {
+                background: linear-gradient(purple,lightgreen,blue);
+            }
+            
+            
+            
+            .follow1 {
+                text-align: center;
+                align-items: center;
+                align-content: center;
+            }
+            .follow2 {
+                overflow-y: scroll;
+                height: 
+                260px;
+                border: 1px dotted black;
+                border-radius: 20px;
+            }
+            
+            
+            
+            .dws {
+                border-radius: 20px;
+                height: 26px;
+                background: radial-gradient(skyblue,pink,blue);
+                margin: 4px;
+                padding: 4px;
+                font-size: 18px;
+                gap: 20px;
+                border: 1px dotted purple;
+                box-shadow: 0 0 10px white;
+                
+                
+                
+                
+                
+            }
+            
+            
+            .poto {
+                height: 350px;
+                width:300px;
+                border-radius: 20px;
+                margin: 5px;
+                
+                
+            }
+            
+.poto-container {
+    
+    height: 400px;
+    width: 330px;
+    overflow: scroll;
+    
+    
+    
+}
+            
+        </style>
+    </head>
+    <body>
+        <div id="menu" class="mn" onclick="menu.hidden^=1" hidden>
+            <center>
+                        
+ <div class="cv">
+<img src="ceo.png" class="c" onclick="on.hidden^=1">
+  </div>
+      </center>
+            
+            <h2>Fateema Aliyu Muhammad</h2>
+            <h4>Phone Number:<b> +239060955068.</b></h4>
+            <p>Date of Birth <b>: 2006, march, 20.</b></p>
+  
+            
+            
+            
+        </div>
+      <img src="ceo.png" id="on" class="on" onclick="on.hidden^=1" hidden>
+
+        <div class="container1">
+            <img src="ceo.png" class="img" onclick="on.hidden^=1">
+            <div class="br"></div>
+            </div>
+        <h3 onclick="menu.hidden^=1">Fateema Aliyu 313</h3>
+        
+        <button class="bn" ><b id="change">Follow Me</b></button>
+        <section class="hr">
+            
+        <h5><b onclick="follow.hidden^=1"> followers : 100k    |</b> <b onclick="post.hidden^=1">post : 1k</b>  |  likes : <b>2M</b></h5> 
+        <div id="follow" class="follow1" hidden>
+            <h1>Followers</h1>
+            <div class="follow2">
+        <h6 class="bi">Aliyu muhammad</h6>
+      <h6 class="bi">Muhammad Musa</h6>
+            <h6 class="bi">Muhammad Baqeer</h6>
+            <h6 class="bi">Ali yusuf</h6>
+            <h6 class="bi">Hauwa Adamu</h6>
+            <h6 class="bi">Rukaiyyah muhammad</h6>
+            <h6 class="bi">Fateema Isah</h6>
+            <h6 class="bi">Aliyu Haidar</h6>
+            </div>
+
+    
+        </div>
+        
+        
+        
+        
+        <div class="post" id="post" hidden>
+            
+            <p>post</p>
+            
+            <button class="dws" onclick="hoto.hidden^=1">Pictures</button>
+            <button class="dws">Reels</button>
+            <button class="dws">All</button>
+            
+            
+            
+        </div>
+        
+        <div id="hoto" hidden class="poto-container">
+            
+            <img src="ceo.png" class="poto">
+            
+            <img src="ceo.png" class="poto">
+            
+            
+            
+            
+        </div>
+        </section>
+        
+  
+  <div class="ring"></div>
+  
+  <div class="go"></div>
+  <div class="po">
+
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+<div class="hi"></div>
+
+</div>
+
+
+
+<script>
+    
+    
+    
+</script>
+    </body>
+</html>
